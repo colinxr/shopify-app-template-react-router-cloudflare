@@ -73,9 +73,7 @@ describe("Prisma AsyncLocalStorage Isolation", () => {
     ]);
   });
 
-  it("should throw when accessing store outside of run", () => {
-    expect(() => {
-      prismaStorage.getStore();
-    }).toThrow("Prisma Client accessed outside of request context");
+  it("should return undefined when accessing store outside of run", () => {
+    expect(prismaStorage.getStore()).toBeUndefined();
   });
 });
