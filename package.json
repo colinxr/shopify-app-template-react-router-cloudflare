@@ -30,7 +30,6 @@
   },
   "dependencies": {
     "@cloudflare/vite-plugin": "^1.0.0",
-    "@prisma/adapter-d1": "^6.16.3",
     "@prisma/client": "^6.16.3",
     "@react-router/dev": "^7.12.0",
     "@react-router/fs-routes": "^7.12.0",
@@ -48,6 +47,7 @@
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20250121.0",
+    "@prisma/adapter-d1": "^7.2.0",
     "@shopify/api-codegen-preset": "^1.2.0",
     "@shopify/polaris-types": "^1.0.1",
     "@types/eslint": "^9.6.1",
