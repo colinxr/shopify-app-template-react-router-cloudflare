@@ -1,0 +1,20 @@
+name = "your-app-name"
+main = "./build/server/worker.js"
+compatibility_date = "2025-01-19"
+compatibility_flags = ["nodejs_compat"]
+
+[build]
+command = "npm run build:worker"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "your-app-db"
+database_id = "your-d1-database-id"
+
+[vars]
+NODE_ENV = "production"
+
+[observability]
+[observability.logs]
+enabled = true
+invocation_logs = true
